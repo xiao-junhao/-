@@ -112,8 +112,5 @@ CMakeLists.txt         另一种构建入口
 
 本次真实渲染使用RTX4060 Laptop GPU、OpenGL3.3 NVIDIA驱动；固定种子场景有32,046个顶点与106盏对应灯具，渲染同时选取最近16盏。截图验收OpenGL错误数为0，参数见[screenshots/capture-manifest.json](screenshots/capture-manifest.json)。不同显卡性能会不同，截图中的瞬时FPS不是统一性能承诺。
 
-## 提交
 
-仓库用于上传源码、文档与真实截图。无需上传build、bin、.vs、用户设置、临时TGA或任何账号凭据。
 
-按任务书要求，将公开仓库地址填写到腾讯文档中本人所在行。腾讯文档链接及本人行仍需由提交者确认；本项目不自动修改任何未指定的在线表格。

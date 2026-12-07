@@ -1,0 +1,9 @@
+build/
+.vs/
+*.user
+*.suo
+*.log
+*.tga
+environment.zip
+release/*.zip
+bin/

@@ -1,0 +1,8 @@
+{
+  "result": "PASS",
+  "seeds": 250,
+  "uniqueLayouts": 250,
+  "movementSteps": 1319164,
+  "branchesAcrossLayouts": 12911,
+  "checks": ["all cells connected","at least six corridors","branching","flat and sloped floors","three full walking routes per seed","collision and outer boundaries","deterministic seed","multiple lamps"]
+}
